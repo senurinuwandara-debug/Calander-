@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mathra Calendar</string>
+    <string name="widget_description">Digital clock, Sri Lankan date, and upcoming Poya or public holiday</string>
+    <string name="alarm_channel_name">Alarms</string>
+    <string name="alarm_channel_desc">Scheduled alarms and snooze notifications</string>
+    <string name="reminder_channel_name">Holidays &amp; Reminders</string>
+    <string name="reminder_channel_desc">Sri Lankan Poya days, holidays, birthdays, and personal events</string>
+    <string name="timer_channel_name">Timer</string>
+    <string name="timer_channel_desc">Countdown timer completion alerts</string>
+</resources>

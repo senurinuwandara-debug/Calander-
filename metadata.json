@@ -1,0 +1,6 @@
+{
+  "name": "Mathra Calendar",
+  "description": "Sri Lankan smart calendar, verified Poya and public holidays, festival photography, animated clock, alarms, timers, live weather, and multilingual Sinhala/English/Tamil experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
